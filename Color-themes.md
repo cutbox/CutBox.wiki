@@ -1,4 +1,4 @@
-### CutBox has a few color themes to choose from, use <kbd>Cmd</kbd> + <kbd>t</kbd> to cycle through them:
+**CutBox has a few color themes to choose from, use <kbd>Cmd</kbd> + <kbd>t</kbd> to cycle through them:**
 
 [![](https://raw.githubusercontent.com/cutbox/CutBox/master/CutBox/CutBox/GraphicAssets/themes/darkness_thumb.png)](https://raw.githubusercontent.com/cutbox/CutBox/master/CutBox/CutBox/GraphicAssets/themes/darkness.png)
 [![](https://raw.githubusercontent.com/cutbox/CutBox/master/CutBox/CutBox/GraphicAssets/themes/skylight_thumb.png)](https://raw.githubusercontent.com/cutbox/CutBox/master/CutBox/CutBox/GraphicAssets/themes/skylight.png)
