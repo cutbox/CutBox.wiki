@@ -1,5 +1,5 @@
+### CutBox has a few color themes to choose from:
 
-CutBox has a few color themes to choose from:
 [![](https://raw.githubusercontent.com/cutbox/CutBox/master/CutBox/CutBox/GraphicAssets/themes/darkness_thumb.png)](https://raw.githubusercontent.com/cutbox/CutBox/master/CutBox/CutBox/GraphicAssets/themes/darkness.png)
 [![](https://raw.githubusercontent.com/cutbox/CutBox/master/CutBox/CutBox/GraphicAssets/themes/skylight_thumb.png)](https://raw.githubusercontent.com/cutbox/CutBox/master/CutBox/CutBox/GraphicAssets/themes/skylight.png)
 [![](https://raw.githubusercontent.com/cutbox/CutBox/master/CutBox/CutBox/GraphicAssets/themes/sandy-beach_thumb.png)](https://raw.githubusercontent.com/cutbox/CutBox/master/CutBox/CutBox/GraphicAssets/themes/sandy-beach.png)
