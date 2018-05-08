@@ -8,9 +8,8 @@ Welcome to the CutBox wiki!
 - [[Preferences]]
 - [[Color themes]]
 
-- [x] Remove "advanced use" notes and move them to Wiki pages
-    - [ ] Multi-item select and paste
-    - [ ] Using favorites
+- - -
+
 - [ ] Cover all features use animated gifs to demonstrate - link from a bullet list to wiki pages
     - [ ] Select single item by search
     - [ ] Select multi item select and paste
