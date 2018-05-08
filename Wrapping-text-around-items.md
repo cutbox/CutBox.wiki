@@ -26,7 +26,7 @@ With CutBox I don't have to do that.  Now I can just do this:
 
         [32.14, 52.21, 44.52, 93.13]
 
-![](CutBox/CutBox/GraphicAssets/cutbox-multiple.gif)
+![](https://raw.githubusercontent.com/cutbox/CutBox/master/CutBox/CutBox/GraphicAssets/cutbox-multiple.gif)
 
 Note: at the moment the sort order of the items will be in the reverse order you copied the items.  For example, I copy 1, then 2, then 3, When I paste them back... I get `3 2 1`.
 
