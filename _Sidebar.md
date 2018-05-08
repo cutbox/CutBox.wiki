@@ -5,4 +5,4 @@
 #### [[Preferences]]
 #### [[Color themes]]
 
-[Get the latest release... ](https://github.com/cutbox/CutBox/releases)
+[Download CutBox](https://github.com/cutbox/CutBox/releases)
