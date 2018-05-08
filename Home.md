@@ -1,9 +1,13 @@
 Welcome to the CutBox wiki!
 
 - [[Start CutBox when you login]]
+- [[Searching]]
+    - [[Fuzzy match searching]]
+    - [[Regular expression searching]]
 - [[Pasting multiple items]]
     - [[Joining and wrapping multiple items]]
 - [[Favorites]]
+    - [[Protecting Favorites]]
 - [[Preferences]]
 - [[Color themes]]
 
