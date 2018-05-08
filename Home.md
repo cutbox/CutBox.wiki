@@ -2,8 +2,7 @@ Welcome to the CutBox wiki!
 
 - [[Start CutBox when you login]]
 - [[Pasting multiple items]]
-    - [[Joining text between items]]
-    - [[Wrapping text around items]]
+    - [[Joining and wrapping multiple items]]
 - [[Favorites]]
 - [[Preferences]]
 - [[Color themes]]
