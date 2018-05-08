@@ -6,9 +6,8 @@ For example, if I wanted to collect a list of numbers from various different pla
 
 With CutBox I don't have to do that.  Now I can just do this:
 
-1. Set CutBox search mode to regexp
-1. Set my join and wraping strings up in CutBox preferences
-1. e.g. my target is JavaScript code, I want to use an array of decimal numbers
+1. Se join and wraping strings up in CutBox preferences
+1. e.g. assuming I want to make an array of decimal numbers
     1. Set my join string to `, `
     1. Set wrapping on
         1. Set my start string to `[`
