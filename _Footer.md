@@ -1,1 +1,1 @@
-CutBox, a nice little pasteboard time-machine
+[CutBox](https://cutbox.github.io/), a nice little pasteboard time-machine
