@@ -6,6 +6,8 @@ Welcome to the CutBox wiki!
     - [[Regular expression searching]]
 - [[Pasting multiple items]]
     - [[Joining and wrapping multiple items]]
+- [[Javascript support]]
+    - [[Examples]]
 - [[Favorites]]
     - [[Protecting Favorites]]
 - [[Preferences]]
