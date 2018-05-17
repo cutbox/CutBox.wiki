@@ -15,3 +15,7 @@ CutBox default search mode uses fuzzy matching, type some characters and CutBox 
 # Regular expression searching
 
 For very specific match/filtering use PCRE (Perl compatible regular expressions), you can select case insensitive and case sensitive matching.
+
+# Switching between search modes
+
+Use <kbd>**Cmd**</kbd> + <kbd>**S**</kbd> to switch between search modes. (The current mode is indicated on the search popup and in the CutBox menu.
