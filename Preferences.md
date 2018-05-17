@@ -24,4 +24,4 @@ If you would like more flexibility for wrapping and joining text you can script 
 
 - Reload your `~/.cutbox.js` script.
 
-Read more about Javascript support [[Javascript]]
+Read more about Javascript support [[Javascript-support]]
