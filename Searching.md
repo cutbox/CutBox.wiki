@@ -10,7 +10,7 @@ In the search bar, begin typing what you want to paste.  You'll see matches show
 
 # Switching between search modes
 
-Use <kbd>**Cmd**</kbd> + <kbd>**S**</kbd> to switch between search modes. (The current mode is indicated on the search popup and in the CutBox menu.
+Use <kbd>**Cmd**</kbd> + <kbd>**S**</kbd> to switch between search modes. (The current mode is indicated on the search popup and in the CutBox menu.)
 
 # Fuzzy match searching
 
