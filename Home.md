@@ -5,7 +5,7 @@ Welcome to the CutBox wiki!
 - [[Pasting multiple items]]
     - [[Joining and wrapping multiple items]]
 - [[Javascript support]]
-    - [[Examples]]
+    - [[Javascript Examples]]
 - [[Favorites]]
     - [[Protecting Favorites]]
 - [[Preferences]]
