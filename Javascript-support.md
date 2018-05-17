@@ -9,14 +9,14 @@ CutBox and press **Cmd** + **Enter**
 
 ## Add functions to `~/.cutbox.js`
 
-Cutbox will read from `~/.cutbox.js` when it starts
+Cutbox will read this file when it starts up.
 
 See an example and `~/cutbox.js` here... [[Javascript Examples]]
 
-You can **Reload Javascript** in the CutBox's
-Javascript preferences.
+(You can **Reload Javascript** in the CutBox's
+Javascript preferences.)
 
-CutBox will look for functions added to (`cutboxFunctions`).
+CutBox will look for functions in an array called (`cutboxFunctions`).
 
 See bolow:
 
