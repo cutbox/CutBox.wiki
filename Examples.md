@@ -1,4 +1,4 @@
-```
+```javascript
 var join = i => i.join(i.length > 0 ? "\n" : "");
 
 var squeeze = i => join( i.map( s => s.replace(/\s+/g, ' ')));
