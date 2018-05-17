@@ -11,7 +11,7 @@ CutBox and press **Cmd** + **Enter**
 
 Cutbox will read from `~/.cutbox.js` when it starts
 
-See an example [[Javascript Examples|`~/cutbox.js`]]
+See an example and `~/cutbox.js` here... [[Javascript Examples]]
 
 You can **Reload Javascript** in the CutBox's
 Javascript preferences.
