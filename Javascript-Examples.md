@@ -1,3 +1,5 @@
+Example `~/.cutbox.js`
+
 ```javascript
 var join = i => i.join(i.length > 0 ? "\n" : "");
 
