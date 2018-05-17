@@ -2,7 +2,7 @@
 
 ### Multi item select and paste
 
-[[images/cutbox-wrap-preferences.gif]]
+[[images/cutbox-preferences-protect-favorites.png]]
 
 CutBox also allows you to select multiple pasteboard items and paste
 them all back in one go.
