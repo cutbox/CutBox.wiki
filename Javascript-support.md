@@ -1,6 +1,6 @@
 # Pasting through Javascript
 
-CutBox will allow you to paste through a Javascript function.
+CutBox will allow you to send your paste through Javascript functions before it's pasted back to text.
 
 ## How do I paste through Javascript?
 
