@@ -8,6 +8,10 @@ In the search bar, begin typing what you want to paste.  You'll see matches show
 
 ![](https://raw.githubusercontent.com/cutbox/CutBox/master/CutBox/CutBox/GraphicAssets/cutbox-search-fuzzy.png)
 
+# Switching between search modes
+
+Use <kbd>**Cmd**</kbd> + <kbd>**S**</kbd> to switch between search modes. (The current mode is indicated on the search popup and in the CutBox menu.
+
 # Fuzzy match searching
 
 CutBox default search mode uses fuzzy matching, type some characters and CutBox will find them in anything you've copied.
@@ -16,6 +20,5 @@ CutBox default search mode uses fuzzy matching, type some characters and CutBox 
 
 For very specific match/filtering use PCRE (Perl compatible regular expressions), you can select case insensitive and case sensitive matching.
 
-# Switching between search modes
 
-Use <kbd>**Cmd**</kbd> + <kbd>**S**</kbd> to switch between search modes. (The current mode is indicated on the search popup and in the CutBox menu.
+
