@@ -11,16 +11,3 @@ Welcome to the CutBox wiki!
 - [[Preferences]]
 - [[Color themes]]
 
-- - -
-
-- [ ] Cover all features use animated gifs to demonstrate - link from a bullet list to wiki pages
-    - [ ] Select single item by search
-    - [ ] Select multi item select and paste
-        - [x] Join multiple items by a string
-        - [x] Wrap multiple items in string pair
-    - [ ] Remove selected items
-    - [ ] Toggle selected items as favorites / show only favorites
-    - [ ] Protect favorites
-    - [ ] Compact UI
-    - [ ] History limit/capacity
-    - [ ] Clear history
