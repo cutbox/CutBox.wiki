@@ -5,11 +5,21 @@ var join = i => i.join(i.length > 0 ? "\n" : "");
 
 var squeeze = i => join( i.map( s => s.replace(/\s+/g, ' ')));
 
+var operatorSpacing = i => join(i.map(string =>
+                                 string
+                                 .replace(/\s*([-=+/*%])\s*/g," $1 ")
+                                 .replace(/([-+=/*%])\s*([-+=/*%])/g, "$1$2")
+                                ));
+
 var cutboxFunctions = [
   {
     name: "Squeeze",
     key: "s",
     fn: squeeze,
+  },
+  {
+    name: "Operator spacing",
+    fn: operatorSpacing
   },
   {
     name: "Double Quoted",
