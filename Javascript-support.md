@@ -1,11 +1,15 @@
 # Pasting through Javascript
 
-CutBox will allow you to send your paste through Javascript functions before it's pasted back to text.
+CutBox can send your selected history item(s) through any Javascript functions you want before it's pasted.
 
 ## How do I paste through Javascript?
 
 To send your paste through javascript, select one or more item(s) in
 CutBox and press **Cmd** + **Enter**
+
+You'll see a new list showing your function names and preview of their output.
+
+Fuzzy search will filter down the functions by name, move up and down to select a function, pressing enter will paste.
 
 ## Add functions to `~/.cutbox.js`
 
@@ -13,8 +17,7 @@ Cutbox will read this file when it starts up.
 
 See an example and `~/cutbox.js` here... [[Javascript Examples]]
 
-(You can **Reload Javascript** in the CutBox's
-Javascript preferences.)
+(You can **Reload Javascript** and interact with a Javascript [REPL](https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop) in CutBox's preferences.)
 
 CutBox will look for functions in an array called (`cutboxFunctions`).
 
