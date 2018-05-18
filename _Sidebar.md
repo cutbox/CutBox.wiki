@@ -1,4 +1,4 @@
-# [Wiki](https://github.com/cutbox/CutBox/wiki)
+# [CutBox help](https://github.com/cutbox/CutBox/wiki)
 
 - [[Searching]]
 - [[Pasting multiple items]]
