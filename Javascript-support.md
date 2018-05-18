@@ -18,7 +18,7 @@ Javascript preferences.)
 
 CutBox will look for functions in an array called (`cutboxFunctions`).
 
-See bolow:
+See below:
 
 ```javascript
 var joining = items => items.map(e => e )
@@ -29,7 +29,6 @@ var joining = items => items.map(e => e )
 var cutboxFunctions = [
   {
     name: "Join",
-    key: "j", // Shortcut key
     fn: joining // You can use any function defined in .cutbox.js
   },
   {
