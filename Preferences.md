@@ -22,6 +22,8 @@ If you would like more flexibility for wrapping and joining text you can script 
 
 # Javascript
 
+Use the Javascript REPL to check your `~/.cutbox.js` is working as you expected (Type `help` to list some useful commands)
+
 - Reload your `~/.cutbox.js` script.
 
 Read more about Javascript support [[Javascript-support]]
