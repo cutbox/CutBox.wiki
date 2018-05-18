@@ -1,6 +1,6 @@
 CutBox help wiki!
 
-- [[Searching]]
+- [[Searching]] (and pasting)
 - [[Pasting multiple items]]
     - [[Joining and wrapping multiple items]]
 - [[Javascript support]]
