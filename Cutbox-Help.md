@@ -1,5 +1,3 @@
-CutBox help wiki!
-
 - [[Searching]] (and pasting)
 - [[Pasting multiple items]]
     - [[Joining and wrapping multiple items]]
