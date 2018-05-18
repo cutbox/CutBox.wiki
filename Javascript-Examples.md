@@ -46,9 +46,8 @@ ${join(i.map(e => `${e},`))}
 ]`,
   },
   {
-    name: "Cutbox Issue URL",
-    key: "i",
-    fn: i => join(i.map(e => `https://github.com/CutBox/CutBox/issues/${e}`)),
+    name: "Localized Pair",
+    fn: i => `"${i[0]}" = "${i[1]}";`
   },
   {
     name: "Markdown code fenced",
