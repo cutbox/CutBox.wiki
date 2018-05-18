@@ -11,3 +11,4 @@ CutBox help wiki!
 - [[Start CutBox when you login]]
 - [[Color themes]]
 
+# [Download CutBox](https://github.com/cutbox/CutBox/releases)
