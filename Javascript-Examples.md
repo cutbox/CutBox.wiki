@@ -7,8 +7,8 @@ var squeeze = i => join( i.map( s => s.replace(/\s+/g, ' ')));
 
 var operatorSpacing = i => join(i.map(string =>
                                  string
-                                 .replace(/\s*([-=+/*%])\s*/g," $1 ")
-                                 .replace(/([-+=/*%])\s*([-+=/*%])/g, "$1$2")
+                                 .replace(/\s*([-=+/*%<>])\s*/g," $1 ")
+                                 .replace(/([-+=/*%<>])\s*([-+=])/g, "$1$2")
                                 ));
 
 var cutboxFunctions = [
