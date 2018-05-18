@@ -28,12 +28,11 @@ var joining = items => items.map(e => e )
 
 var cutboxFunctions = [
   {
-    name: "Join",
+    name: "Join", // Names should be unique (if not the first named fn will win.)
     fn: joining // You can use any function defined in .cutbox.js
   },
   {
     name: "Join spaced",
-    key: "s",
     fn: i => i.join(" ") // You can define functions inline
   },
 ]
