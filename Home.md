@@ -1,4 +1,4 @@
-Welcome to the CutBox wiki!
+CutBox help wiki!
 
 - [[Searching]]
 - [[Pasting multiple items]]
