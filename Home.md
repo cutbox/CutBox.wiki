@@ -1,6 +1,5 @@
 Welcome to the CutBox wiki!
 
-- [[Start CutBox when you login]]
 - [[Searching]]
 - [[Pasting multiple items]]
     - [[Joining and wrapping multiple items]]
@@ -9,5 +8,6 @@ Welcome to the CutBox wiki!
 - [[Favorites]]
     - [[Protecting Favorites]]
 - [[Preferences]]
+- [[Start CutBox when you login]]
 - [[Color themes]]
 
