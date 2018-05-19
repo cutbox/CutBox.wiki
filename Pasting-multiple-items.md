@@ -7,17 +7,18 @@ Let's take a look at how this works.
 
 1. Open CutBox with <kbd>**Cmd**</kbd> + <kbd>**Shift**</kbd> + <kbd>**V**</kbd>
 1. Search/Select some items with the mouse / keyboard
-    1. The order you select items is preserved, note the preview update as you change the selection.
-1. Press enter to paste all the items.
+   - _The order you select items is preserved_
+   - Preview will show you the paste output as you change item selection
+1. Press enter to paste what you can see in preview
 
-For example, let's say you had these words in your CutBox history as separate items:
+Let's say you had these words in your CutBox history as separate items, copy them one by one to try this out for yourself.
 
 > Hello
 > World
 > Foo
 > Bar
 
-You can select each one, let's say we select them in the order: **Foo**, **Bar**, **Hello**, **World**.
+We'll select them in this order: **Foo**, **Bar**, **Hello**, **World**.
 
 Press <kbd>Enter</kbd> and CutBox will paste:
 
