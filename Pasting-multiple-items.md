@@ -13,17 +13,20 @@ Let's take a look at how this works.
 
 Let's say you had these words in your CutBox history as separate items, copy them one by one to try this out for yourself.
 
-> Hello
-> World
-> Foo
-> Bar
+```text
+Hello
+World
+Foo
+Bar
+```
 
 We'll select them in this order: **Foo**, **Bar**, **Hello**, **World**.
 
 Press <kbd>Enter</kbd> and CutBox will paste:
 
-> Foo
-> Bar
-> Hello
-> World
-
+```text
+Foo
+Bar
+Hello
+World
+```
