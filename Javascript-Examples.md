@@ -11,7 +11,7 @@ var operatorSpacing = i => join(i.map(string =>
                                  .replace(/([-+=/*%<>])\s*([-+=])/g, "$1$2")
                                 ));
 
-var markdownCodeIndent = str => str.replace(/^/mg, "    ")
+var markdownCodeIndent = str => str.replace(/^/mg, "    ");
 
 var cutboxFunctions = [
   {
