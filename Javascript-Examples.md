@@ -11,6 +11,8 @@ var operatorSpacing = i => join(i.map(string =>
                                  .replace(/([-+=/*%<>])\s*([-+=])/g, "$1$2")
                                 ));
 
+var markdownCodeIndent = str => str.replace(/^/mg, "    ")
+
 var cutboxFunctions = [
   {
     name: "Squeeze",
@@ -53,7 +55,7 @@ ${join(i)}
   {
     name: "Markdown code indented",
     fn: i => join(
-      i.map(e => `    ${e}`)
+      i.map(e => markdownCodeIndent(e) )
     )
   },
   {
