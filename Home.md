@@ -1,11 +1,11 @@
 - [[Searching]] (and pasting)
 - [[Pasting multiple items]]
-- [[Javascript support]]
-    - [[Javascript Examples]]
 - [[Favorites]]
     - [[Protecting Favorites]]
 - [[Preferences]]
 - [[Start CutBox when you login]]
 - [[Color themes]]
+- [[Javascript support]]
+    - [[Javascript Examples]]
 
 # [Download CutBox](https://github.com/cutbox/CutBox/releases)
