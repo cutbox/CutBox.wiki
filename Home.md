@@ -8,4 +8,4 @@
 - [[Javascript support]]
     - [[Javascript Examples]]
 
-# [Download CutBox](https://github.com/cutbox/CutBox/releases)
+### [Download CutBox](https://github.com/cutbox/CutBox/releases)
