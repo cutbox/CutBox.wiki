@@ -48,6 +48,8 @@ CutBox expects your javascript functions to...
 - accept a single argument, an array of strings `[String]`
 - and return a string `-> String`
 
+[[CutBox.js specification]]
+
 Here's a simple example of such a function in Javascript ES6:
 
 ```javascript
