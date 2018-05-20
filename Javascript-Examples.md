@@ -66,6 +66,10 @@ ${join(i)}
     name: "Lower cased",
     fn: i => join(i.map(e => e.toLowerCase())),
   },
+  {
+    name: "Eval",
+    fn: i => eval(i.join(";"))
+  }
 ];
 ```
 
