@@ -24,10 +24,15 @@
 
 If you would like more flexibility for wrapping and joining text you can script CutBox with Javascript...
 
+[[images/cutbox-advanced-prefs.png]]
+
 # Javascript
 
 Use the Javascript REPL to check your `~/.cutbox.js` is working as you expected (Type `help` to list some useful commands)
 
 - Reload your `~/.cutbox.js` script.
+- Clear the REPL
+
+[[images/cutbox-js-prefs.png]]
 
 Read more about Javascript support [[Javascript-support]]
