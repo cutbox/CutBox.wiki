@@ -4,6 +4,8 @@
 - Launch on Login (start CutBox every time you login)
 - Protect favorites (when you clear CutBox favorites are safe)
 
+[[images/cutbox-general-prefs.png]]
+
 # Display
 
 - Compact UI - only show the search bar until you start typing or press <kbd>up</kbd>.  Pressing <kbd>Enter</kbd> will paste whatever is at the top of CutBox history (the last thing copied or pasted)
