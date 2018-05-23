@@ -10,6 +10,8 @@
 
 - Color theme - select from a few different color themes.
 
+[[images/cutbox-select-theme.png]]
+
 # Advanced 
 
 - History Limit - limit how much CutBox stores, by default that's unlimited, so you may find things slowing down if you have too much in the history.  (You can see how much space is used by history items here too.)
