@@ -4,38 +4,38 @@ CutBox has a few color themes to choose from, use <kbd>Cmd</kbd> + <kbd>t</kbd> 
 
 [[images/darkness.png]]
 
-# skylight
+# Skylight
 
 [[images/skylight.png]]
 
-# sandy-beach
+# Sandy Beach
 
 [[images/sandy-beach.png]]
 
-# darktooth
+# Darktooth
 
 [[images/darktooth.png]]
 
-# creamsody
+# Creamsody
 
 [[images/creamsody.png]]
 
-# purple-haze
+# Purple Haze
 
 [[images/purple-haze.png]]
 
-# verdant
+# Verdant
 
 [[images/verdant.png]]
 
-# amber-cathode
+# Amber Cathode
 
 [[images/amber-cathode.png]]
 
-# macos
+# macOS
 
 [[images/macos.png]]
 
-# macos-graphite
+# macOS Graphite
 
 [[images/macos-graphite.png]]
