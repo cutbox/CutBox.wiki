@@ -79,14 +79,21 @@ ${join(i)}
     fn: i => join(i.map(e => e.toLowerCase())),
   },
   {
+
     // Evalate the selection in the CutBox 
     // Javascript environment. 
     // -------------------------------------
     // WARN/NOTE: JUST PREVIEWING SELECTED 
     // JS CODE THROUGH THIS WILL FUNC EXECUTE IT!
+
     name: "Eval",
     fn: i => eval(i.join(";"))
   }
 ];
 ```
 
+# Using Eval
+
+Eval is an interesting way to use JS with CutBox.  You can evaluate arithmetic:
+
+`1 + 2 + 3` **`->`** Eval **`->`** `6`
