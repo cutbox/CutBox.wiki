@@ -83,7 +83,7 @@ ${join(i)}
     // Javascript environment. 
     // -------------------------------------
     // WARN/NOTE: JUST PREVIEWING SELECTED 
-    // JS TEXT THROUGH THIS WILL EXECUTE IT!
+    // JS CODE THROUGH THIS WILL EXECUTE IT!
     name: "Eval",
     fn: i => eval(i.join(";"))
   }
