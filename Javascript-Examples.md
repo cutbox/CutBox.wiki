@@ -98,4 +98,4 @@ Eval is an interesting way to use JS with CutBox.  You can evaluate arithmetic:
 
 `1 + 2 + 3` **`->`** Eval **`->`** `6`
 
-Or any JS, which makes it powerful and also dangerous!  If you manage to crash CutBox doing things with Javascript, I'd like to know about it.  Please make sure your bug report describes very clearly how to reproduce.
+Or any JS, which makes it powerful and also dangerous!  If you manage to crash CutBox doing things with Javascript, I'd like to know about it.  Please make sure your bug report describes very clearly how to reproduce the problem.
