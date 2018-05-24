@@ -94,8 +94,12 @@ ${join(i)}
 
 # Using Eval
 
-Eval is an interesting way to use JS with CutBox.  You can evaluate arithmetic:
+Eval is an interesting way to use JS with CutBox.  You can evaluate arithmetic and immediately paste the result:
 
 `1 + 2 + 3` **`->`** Eval **`->`** `6`
 
-Or any JS, which makes it powerful and also dangerous!  If you manage to crash CutBox doing things with Javascript, I'd like to know about it.  Please make sure your bug report describes very clearly how to reproduce the problem.
+Which is handy, you can evaluate **any** JS this way, and the objects created in the JS environment will stay there until CutBox is quit.
+
+This makes it very powerful and also a little bit dangerous!  
+
+If you manage to crash CutBox doing things with Javascript, I'd like to know about it.  Please make sure your bug report describes very clearly how to reproduce the problem.
