@@ -1,11 +1,41 @@
-**CutBox has a few color themes to choose from, use <kbd>Cmd</kbd> + <kbd>t</kbd> to cycle through them:**
+CutBox has a few color themes to choose from, use <kbd>Cmd</kbd> + <kbd>t</kbd> to cycle through them or pick one in preferences.
 
-[![](https://raw.githubusercontent.com/cutbox/CutBox/master/CutBox/CutBox/GraphicAssets/themes/darkness_thumb.png)](https://raw.githubusercontent.com/cutbox/CutBox/master/CutBox/CutBox/GraphicAssets/themes/darkness.png)
-[![](https://raw.githubusercontent.com/cutbox/CutBox/master/CutBox/CutBox/GraphicAssets/themes/skylight_thumb.png)](https://raw.githubusercontent.com/cutbox/CutBox/master/CutBox/CutBox/GraphicAssets/themes/skylight.png)
-[![](https://raw.githubusercontent.com/cutbox/CutBox/master/CutBox/CutBox/GraphicAssets/themes/sandy-beach_thumb.png)](https://raw.githubusercontent.com/cutbox/CutBox/master/CutBox/CutBox/GraphicAssets/themes/sandy-beach.png)
-[![](https://raw.githubusercontent.com/cutbox/CutBox/master/CutBox/CutBox/GraphicAssets/themes/darktooth_thumb.png)](https://raw.githubusercontent.com/cutbox/CutBox/master/CutBox/CutBox/GraphicAssets/themes/darktooth.png)
-[![](https://raw.githubusercontent.com/cutbox/CutBox/master/CutBox/CutBox/GraphicAssets/themes/creamsody_thumb.png)](https://raw.githubusercontent.com/cutbox/CutBox/master/CutBox/CutBox/GraphicAssets/themes/creamsody.png)
-[![](https://raw.githubusercontent.com/cutbox/CutBox/master/CutBox/CutBox/GraphicAssets/themes/purplehaze_thumb.png)](https://raw.githubusercontent.com/cutbox/CutBox/master/CutBox/CutBox/GraphicAssets/themes/purplehaze.png)
-[![](https://raw.githubusercontent.com/cutbox/CutBox/master/CutBox/CutBox/GraphicAssets/themes/verdant_thumb.png)](https://raw.githubusercontent.com/cutbox/CutBox/master/CutBox/CutBox/GraphicAssets/themes/verdant.png)
-[![](https://raw.githubusercontent.com/cutbox/CutBox/master/CutBox/CutBox/GraphicAssets/themes/amber-cathode_thumb.png)](https://raw.githubusercontent.com/cutbox/CutBox/master/CutBox/CutBox/GraphicAssets/themes/amber-cathode.png)
+# Darkness
 
+[[images/darkness.png]]
+
+# skylight
+
+[[images/skylight.png]
+
+# sandy-beach
+
+[[images/sandy-beach.png]
+
+# darktooth
+
+[[images/darktooth.png]
+
+# creamsody
+
+[[images/creamsody.png]
+
+# purple-haze
+
+[[images/purple-haze.png]
+
+# verdant
+
+[[images/verdant.png]
+
+# amber-cathode
+
+[[images/amber-cathode.png]
+
+# macos
+
+[[images/macos.png]
+
+# macos-graphite
+
+[[images/macos-graphite.png]
