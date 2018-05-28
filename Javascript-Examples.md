@@ -7,6 +7,8 @@ require("~/.cutbox/basic.js");
 This will load from `~/.cutbox/basic.js`: 
 
 ```js
+// Save this to ~/.cutbox/basic.js
+
 var stripTags = i => join(i).replace(/<[^>]*>/gm, " ").replace(/[ \t]+/gm, " ").trim();
 
 var join = i => i.join(i.length > 0 ? "\n" : "");
