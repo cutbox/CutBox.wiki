@@ -22,6 +22,11 @@ var cutboxFunctions = [
     fn: squeeze,
   },
   {
+    // Strip XML/HTML tags (naive!)
+    name: "Strip Tags",
+    fn: stripTags,
+  },
+  {
     // Fix up operator spacing
     name: "Operator spacing",
     fn: operatorSpacing
