@@ -1,9 +1,11 @@
 Example `~/.cutbox.js`
 
 ```javascript
+var stripTags = i => join(i).replace(/<[^>]*>/gm, " ").replace(/[ \t]+/gm, " ").trim();
+
 var join = i => i.join(i.length > 0 ? "\n" : "");
 
-var squeeze = i => join( i.map( s => s.replace(/\s+/g, ' ')));
+var squeeze = i => join( i.map( s => s.replace(/[ \t]+/gm, " ")));
 
 var operatorSpacing = i => join(i.map(string =>
                                  string
