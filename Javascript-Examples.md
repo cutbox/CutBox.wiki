@@ -1,10 +1,10 @@
 Example `~/.cutbox.js`
 
 ```js
-require("~/cutbox/basic.js");
+require("~/.cutbox/basic.js");
 ```
 
-This will load from `~/cutbox/basic.js`: 
+This will load from `~/.cutbox/basic.js`: 
 
 ```js
 var stripTags = i => join(i).replace(/<[^>]*>/gm, " ").replace(/[ \t]+/gm, " ").trim();
