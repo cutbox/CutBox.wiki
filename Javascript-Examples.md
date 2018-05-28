@@ -1,5 +1,11 @@
 Example `~/.cutbox.js`
 
+```
+require("~/cutbox/basic.js");
+```
+
+This will load from `~/cutbox/basic.js`: 
+
 ```javascript
 var stripTags = i => join(i).replace(/<[^>]*>/gm, " ").replace(/[ \t]+/gm, " ").trim();
 
