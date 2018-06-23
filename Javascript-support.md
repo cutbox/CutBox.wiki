@@ -17,6 +17,22 @@ Cutbox will read this file when it starts up.
 
 See an example and `~/cutbox.js` here... [[Javascript Examples]]
 
+## Using existing javascript libraries
+
+You can `require` any Javascript file into cutbox.  Use the `require` command.
+
+For example, if you had `mustache.js` in a folder called: `~/.cutbox/`
+
+```
+// Load the mustache library.
+
+require("~/.cutbox/mustache.js")
+
+// Now we can use Mustache (read more at https://github.com/janl/mustache.js/)
+```
+
+## Reloading
+
 (You can **Reload Javascript** and interact with a Javascript [REPL](https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop) in CutBox's preferences.)
 
 CutBox will look for functions in an array called (`cutboxFunctions`).
