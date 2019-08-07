@@ -9,7 +9,7 @@ This will load from `~/.cutbox/basic.js`:
 ```js
 // Save this to ~/.cutbox/basic.js
 
-var stripTags = i => join(i).replace(/<[^>]*>/gm, "");`
+var stripTags = i => join(i).replace(/<[^>]*>/gm, "");
 
 var join = i => i.join(i.length > 0 ? "\n" : "");
 
