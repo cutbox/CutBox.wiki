@@ -8,7 +8,7 @@ Themes are in a JSON format and stored in `~/.config/cutbox/` as files with the 
 
 The JSON format is as follows.
 
-```
+```json
 {
     "name": "Darkness",
     "popupBackgroundColor": "#163242AA",
@@ -45,7 +45,7 @@ If there are errors in your theme, CutBox will not start up.  To debug your them
 
 Spacing values can be floating point or integer, setting them too large will look very bad.  Between `0` and `4` is ok by me.
 
-```
+```shell
 # open a terminal window...
 /Applications/CutBox/Contents/MacOS/CutBox
 ```
