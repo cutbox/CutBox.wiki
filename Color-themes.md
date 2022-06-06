@@ -9,28 +9,28 @@ Themes are in a JSON format and stored in `~/.config/cutbox/` as files with the 
 The JSON format is as follows.
 
 ```
-        {
-            "name": "Darkness",
-            "popupBackgroundColor": "#163242AA",
-            "searchText": {
-                "cursorColor": "#0E1C20",
-                "textColor": "#0E1B21",
-                "backgroundColor": "#ECF3F6",
-                "placeholderTextColor": "#ADC3CC"
-            },
-            "clip": {
-                "backgroundColor": "#0E1B21",
-                "textColor": "#ACC0CA",
-                "highlightColor": "#033E60",
-                "highlightTextColor": "#ACC0CA"
-            },
-            "preview": {
-                "textColor": "#ADC2CC",
-                "backgroundColor": "#060707",
-                "selectedTextBackgroundColor": "#163242"
-            },
-            "spacing": 1
-        }
+{
+    "name": "Darkness",
+    "popupBackgroundColor": "#163242AA",
+    "searchText": {
+        "cursorColor": "#0E1C20",
+        "textColor": "#0E1B21",
+        "backgroundColor": "#ECF3F6",
+        "placeholderTextColor": "#ADC3CC"
+    },
+    "clip": {
+        "backgroundColor": "#0E1B21",
+        "textColor": "#ACC0CA",
+        "highlightColor": "#033E60",
+        "highlightTextColor": "#ACC0CA"
+    },
+    "preview": {
+        "textColor": "#ADC2CC",
+        "backgroundColor": "#060707",
+        "selectedTextBackgroundColor": "#163242"
+    },
+    "spacing": 1
+}
 ```
 
 Color values are hex RGB style, hex RGBA is also usable... e.g.
@@ -50,6 +50,10 @@ Spacing values can be floating point or integer, setting them too large will loo
 /Applications/CutBox/Contents/MacOS/CutBox
 ```
 CutBox will show error messages here. 
+
+# Customizing Built in Themes
+
+You can access the built in themes at https://github.com/cutbox/CutBox/tree/master/CutBox/CutBox/themes
 
 # Darkness
 
