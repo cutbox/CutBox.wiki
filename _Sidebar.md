@@ -7,7 +7,7 @@
 - [[Preferences]]
 - [[Start CutBox when you login]]
 - [[Color themes]]
-- [[Javascript support]]
+- [[Javascript support in CutBox]]
     - [[Javascript Examples]]
 
 # [Download CutBox](https://github.com/cutbox/CutBox/releases)
