@@ -7,5 +7,6 @@
 - [[Color themes]]
 - [[Javascript support in CutBox]]
     - [[Javascript Examples]]
+    - [[cutbox.js-specification]]
 
 ### [Download CutBox](https://github.com/cutbox/CutBox/releases)
