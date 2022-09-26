@@ -1,25 +1,29 @@
-# Pasting through Javascript
+# Pasting through JavaScript
 
-CutBox can send your selected history item(s) through any Javascript functions you want before it's pasted.
+CutBox can send your selected item(s) through JavaScript functions before it's pasted.  You will need to create `~/.cutbox.js` first.
 
-## How do I paste through Javascript?
+```
+touch ~/.cutbox.js
+```
 
-To send your paste through javascript, select one or more item(s) in
+## Add functions to `~/.cutbox.js`
+
+CutBox will read this file when it starts up.
+
+See an example `~/.cutbox.js` here... [[Javascript Examples]]
+
+## How do I paste through JavaScript?
+
+To send your paste through JavaScript, select one or more item(s) in
 CutBox and press **Cmd** + **Enter**
 
 You'll see a new list showing your function names and preview of their output.
 
 Fuzzy search will filter down the functions by name, move up and down to select a function, pressing enter will paste.
 
-## Add functions to `~/.cutbox.js`
+## Using existing JavaScript libraries
 
-Cutbox will read this file when it starts up.
-
-See an example and `~/cutbox.js` here... [[Javascript Examples]]
-
-## Using existing javascript libraries
-
-You can `require` any Javascript file into cutbox.  Use the `require` command.
+You can `require` any JavaScript file into CutBox.  Use the `require` command.
 
 For example, if you had `mustache.js` in a folder called: `~/.cutbox/`
 
@@ -33,7 +37,7 @@ require("~/.cutbox/mustache.js")
 
 ## Reloading
 
-(You can **Reload Javascript** and interact with a Javascript [REPL](https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop) in CutBox's preferences.)
+(You can **Reload JavaScript** in CutBox's preferences.)
 
 CutBox will look for functions in an array called (`cutboxFunctions`).
 
@@ -59,10 +63,10 @@ var cutboxFunctions = [
 
 ## Defining functions
 
-CutBox expects your javascript functions to...
+CutBox expects your JavaScript functions to reduce arrays of strings, to a single string.
 
-- accept a single argument, an array of strings `[String]`
-- and return a string `-> String`
+- They must accept a single argument, an array of strings e.g. `["item", "item"]` or `["item"]`
+- They must return a string `-> String` `"item\nitem"` or `"item"`
 
 [[CutBox.js specification]]
 
