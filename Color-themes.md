@@ -27,7 +27,8 @@ The JSON format is as follows.
     "preview": {
         "textColor": "#ADC2CC",
         "backgroundColor": "#060707",
-        "selectedTextBackgroundColor": "#163242"
+        "selectedTextBackgroundColor": "#163242",
+        "selectedTextColor": "#000000"
     },
     "spacing": 1
 }
