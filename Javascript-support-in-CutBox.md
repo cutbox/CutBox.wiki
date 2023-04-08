@@ -21,6 +21,26 @@ You'll see a new list showing your function names and preview of their output.
 
 Fuzzy search will filter down the functions by name, move up and down to select a function, pressing enter will paste.
 
+## Using shell commands via JavaScript
+
+Via JavaScript you can also access shell commands, through the added command (in v1.5.4 and later):
+
+```js
+shellCommand(command+args)
+```
+
+for example:
+
+```js
+let print = function(s) {
+  return shellCommand("printf '+s+'")
+}
+```
+
+This example will return the output of `printf` (printing the input `s`) which will then be pasted.  Not very useful, but should illustrate usage.
+
+This opens up the use of any programming language to process your selected CutBox items, while pasting them.
+
 ## Using existing JavaScript libraries
 
 You can `require` any JavaScript file into CutBox.  Use the `require` command.
