@@ -25,3 +25,15 @@ Bar
 Hello
 World
 ```
+
+Note you can use CutBox join and wrapping features to do things like:
+
+```python
+Foo, Bar, Hello, World
+```
+
+```python
+(Foo, Bar, Hello, World)
+```
+
+Simply put, you can paste the items in a lot of different ways.  If you exhaust the potential of join & wrap, you can always paste through Javascript or shell commands.
