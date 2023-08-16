@@ -27,27 +27,27 @@ Fuzzy search will filter down the functions by name, move up and down to select 
 
 ## Using shell commands
 
-Via JavaScript you can also access shell commands, through the added command (in v1.5.4 and later):
+You can access shell commands through the `shellCommand` (since CutBox v1.5.4):
 
 ```js
-shellCommand(command+args)
+shellCommand("command args")
 ```
 
 for example:
 
 ```js
-let print = function(s) {
-  return shellCommand("printf '+s+'")
+let files = function(dir) {
+  return shellCommand(`ls ${dir}`)
 }
 ```
 
-This example will return the output of `printf` (printing the input `s`) which will then be pasted.  Not very useful, but should illustrate usage.
+This example will return the output of `ls $dir` which will be pasted.
 
 This opens up the use of any programming language to process your selected CutBox items, while pasting them.
 
 ## Using existing JavaScript libraries
 
-You can `require` any JavaScript file into CutBox.  Use the `require` command.
+`require` any JavaScript file into CutBox.
 
 For example, if you had `mustache.js` in a folder called: `~/.cutbox/`
 
@@ -61,7 +61,7 @@ require("~/.cutbox/mustache.js")
 
 ## Reloading
 
-(You can **Reload JavaScript** in CutBox's preferences.)
+(**Reload JavaScript** in CutBox's preferences.)
 
 CutBox will look for functions in an array called (`cutboxFunctions`).
 
