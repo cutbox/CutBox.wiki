@@ -1,5 +1,9 @@
 # Pasting through JavaScript
 
+([and other languages!](#using-shell-commands))
+
+
+
 CutBox can send your selected item(s) through JavaScript functions before it's pasted.  You will need to create `~/.cutbox.js` first.
 
 ```
@@ -21,7 +25,7 @@ You'll see a new list showing your function names and preview of their output.
 
 Fuzzy search will filter down the functions by name, move up and down to select a function, pressing enter will paste.
 
-## Using shell commands via JavaScript
+## Using shell commands
 
 Via JavaScript you can also access shell commands, through the added command (in v1.5.4 and later):
 
