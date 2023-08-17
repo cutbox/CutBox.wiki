@@ -95,3 +95,7 @@ You can access the built in themes at https://github.com/cutbox/CutBox/tree/mast
 # macOS Graphite
 
 [[images/macos-graphite.png]]
+
+# StandardDark
+
+[[images/standard-dark.png]]
