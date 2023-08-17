@@ -34,7 +34,7 @@ Join and wrapping features for multiple items.
 
 In Advanced preferences you can set the join mode to **New Line** or **Text**
 
-Select **Text** and set the string to `, ` so that our multiple items are pasted like this:
+Choose **Text** mode and set the string to `, ` so that our multiple items are pasted like this:
 
 ```python
 Foo, Bar, Hello, World
