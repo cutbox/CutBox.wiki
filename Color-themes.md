@@ -98,4 +98,4 @@ You can access the built in themes at https://github.com/cutbox/CutBox/tree/mast
 
 # StandardDark
 
-[[images/standard-dark.png]]
+[[images/standarddark.png]]
