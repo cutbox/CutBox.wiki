@@ -54,9 +54,18 @@ Set wrapping start string to: `("` and end strings to: `")` (with Wrapping enabl
 
 If you want to use special text _and_ new lines, use the `\n` newline character.
 
-## Keyboard shortcuts
+e.g. we want to paste our items like this:
 
-Join and wrap have key commands to toggle their state.
+```python
+Foo,
+Bar,
+Hello,
+World
+```
+
+Set the join string to `,\n` (and enable **Text** join mode.)
+
+## Join and wrap Keyboard shortcuts
 
 - Toggle join mode: <kbd>Cmd</kbd> <kbd>-</kbd>
 - Toggle wrapping mode: <kbd>Cmd</kbd> <kbd>[</kbd>
