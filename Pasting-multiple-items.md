@@ -52,7 +52,7 @@ Set wrapping start string to: `("` and end strings to: `")` (with Wrapping enabl
 
 - - -
 
-If you want to use special text _and_ new lines, use the `\n` newline character in any of these strings, as required.
+If you want to use special text _and_ new lines, use the `\n` newline character.
 
 ## Keyboard shortcuts
 
