@@ -40,7 +40,7 @@ Select **Text** and set the string to `, ` so that our multiple items are pasted
 Foo, Bar, Hello, World
 ```
 
-*** Wrapping
+### Wrapping
 
 Enable wrapping in preferences to surround the items with a start and end string. For example let's paste our items like this:
 
