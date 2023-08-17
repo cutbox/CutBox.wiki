@@ -26,14 +26,41 @@ Hello
 World
 ```
 
-Note you can use CutBox join and wrapping features to do things like:
+## Join & Wrap options
+
+Join and wrapping features for multiple items.
+
+### Join
+
+In Advanced preferences you can set the join type **New Line** or **Text**
+
+Select **Text** and set the string to `, ` so that our multiple items are pasted like this:
 
 ```python
 Foo, Bar, Hello, World
 ```
 
+*** Wrapping
+
+Enable wrapping in preferences to surround the items with a start and end string. For example let's paste our items like this:
+
 ```python
 ("Foo", "Bar", "Hello", "World")
 ```
 
-Simply put, you can paste the items in a lot of different ways.  If you exhaust the potential of join & wrap, you can always paste through Javascript or shell commands. (see: [[Javascript-support-in-CutBox]])
+We'd set wrapping on and set the start string to: `("` and end strings to: `")`
+
+Using join and wrap can paste items in a lot of different ways, it's pretty useful if you're working with lists of items.
+
+If you want to use special text _and_ new lines, use the `\n` newline character in any of these strings, as required.
+
+## Keyboard shortcuts
+
+Join and wrap have key commands to toggle their state.
+
+- Toggle join mode: <kbd>Cmd</kbd> <kbd>-</kbd>
+- Toggle wrapping mode: <kbd>Cmd</kbd> <kbd>[</kbd>
+
+
+
+If you exhaust the potential of join & wrap, you can always paste through Javascript or shell commands. (see: [[Javascript-support-in-CutBox]])
