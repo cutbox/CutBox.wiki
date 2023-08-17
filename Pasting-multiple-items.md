@@ -30,9 +30,9 @@ World
 
 Join and wrapping features for multiple items.
 
-### Join
+### Join modes
 
-In Advanced preferences you can set the join type **New Line** or **Text**
+In Advanced preferences you can set the join mode to **New Line** or **Text**
 
 Select **Text** and set the string to `, ` so that our multiple items are pasted like this:
 
@@ -40,7 +40,7 @@ Select **Text** and set the string to `, ` so that our multiple items are pasted
 Foo, Bar, Hello, World
 ```
 
-### Wrapping
+### Wrapping mode
 
 Enable wrapping in preferences to surround the items with a start and end string. For example let's paste our items like this:
 
@@ -48,7 +48,9 @@ Enable wrapping in preferences to surround the items with a start and end string
 ("Foo", "Bar", "Hello", "World")
 ```
 
-We'd set wrapping on and set the start string to: `("` and end strings to: `")`
+Set wrapping start string to: `("` and end strings to: `")` (with Wrapping enabled)
+
+- - -
 
 Using join and wrap can paste items in a lot of different ways, it's pretty useful if you're working with lists of items.
 
