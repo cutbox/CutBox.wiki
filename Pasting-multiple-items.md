@@ -52,8 +52,6 @@ Set wrapping start string to: `("` and end strings to: `")` (with Wrapping enabl
 
 - - -
 
-Using join and wrap can paste items in a lot of different ways, it's pretty useful if you're working with lists of items.
-
 If you want to use special text _and_ new lines, use the `\n` newline character in any of these strings, as required.
 
 ## Keyboard shortcuts
@@ -63,6 +61,8 @@ Join and wrap have key commands to toggle their state.
 - Toggle join mode: <kbd>Cmd</kbd> <kbd>-</kbd>
 - Toggle wrapping mode: <kbd>Cmd</kbd> <kbd>[</kbd>
 
+- - -
 
+Using join and wrap can paste items in a lot of different ways, it's pretty useful if you're working with lists of items.
 
-If you exhaust the potential of join & wrap, you can always paste through Javascript or shell commands. (see: [[Javascript-support-in-CutBox]])
+If you exhaust the potential of join & wrap, you can always paste through Javascript or shell commands. (see: [[Javascript support in CutBox]])
