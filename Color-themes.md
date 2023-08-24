@@ -101,3 +101,124 @@ Spacing values can be floating point or integer, setting them too large will loo
 ```
 CutBox will show error messages here. 
 
+# User Customized Themes
+
+### Olivetti-lettera 
+
+[[images/olivetti-lettera.png]]
+
+```json
+{
+    "name": "Olivetti Lettera",
+    "popupBackgroundColor":            "#658487",
+    "searchText": {
+        "cursorColor":                 "#77777777",
+        "textColor":                   "#000000DD",
+        "backgroundColor":             "#00000011",
+        "placeholderTextColor":        "#465C60"
+    },
+    "clip": {
+        "backgroundColor":    "#FFECE3",
+        "textColor":          "#2E3337",
+        "highlightColor":     "#658487EE",
+        "highlightTextColor": "#FFFFFFAA"
+    },
+    "preview": {
+        "textColor":                   "#FFFFFFCC",
+        "backgroundColor":             "#00000077",
+        "selectedTextBackgroundColor": "#658487EE",
+        "selectedTextColor":           "#20252980"
+    },
+    "spacing": 0
+}
+```
+
+### Aquaman
+
+[[images/aquaman.png]]
+
+```json
+{
+    "name": "Aquaman",
+    "popupBackgroundColor":            "#332F2EEE",
+    "searchText": {
+        "cursorColor":                 "#31EFE277",
+        "textColor":                   "#F9E6DDDD",
+        "backgroundColor":             "#332A26",
+        "placeholderTextColor":        "#70635E88"
+    },
+    "clip": {
+        "backgroundColor":    "#23211F",
+        "textColor":          "#F9E7DE",
+        "highlightColor":     "#0B6F7599",
+        "highlightTextColor": "#F9E7DE"
+    },
+    "preview": {
+        "textColor":                   "#31EFE299",
+        "backgroundColor":             "#001A18",
+        "selectedTextBackgroundColor": "#009C9555",
+        "selectedTextColor":           "#000000"
+    },
+    "spacing": 0
+}
+```
+
+### Standard 
+
+[[images/standard.png]]
+
+```json
+{
+    "name": "Standard",
+    "popupBackgroundColor":            "#282C32",
+    "searchText": {
+        "cursorColor":                 "#F0FFFC77",
+        "textColor":                   "#FFFFFFDD",
+        "backgroundColor":             "#282C32",
+        "placeholderTextColor":        "#7C7C7C88"
+    },
+    "clip": {
+        "backgroundColor":    "#24292D",
+        "textColor":          "#FFECE3",
+        "highlightColor":     "#667578A9",
+        "highlightTextColor": "#FFECE3"
+    },
+    "preview": {
+        "textColor":                   "#FFECE3",
+        "backgroundColor":             "#202529",
+        "selectedTextBackgroundColor": "#66757830",
+        "selectedTextColor":           "#EBF7FF80"
+    },
+    "spacing": 0
+}
+```
+
+### Broken
+
+[[images/broken.png]]
+
+```json
+{
+    "name": "Broken",
+    "popupBackgroundColor": "#00000055",
+    "searchText": {
+        "cursorColor": "#FFFFFF",
+        "textColor": "#FFFFFF",
+        "backgroundColor": "#000000",
+        "placeholderTextColor": "#333333"
+    },
+    "clip": {
+        "backgroundColor": "#111111",
+        "textColor": "#FFFFFF",
+        "highlightColor": "#4175A7AA",
+        "highlightTextColor": "#FFFFFF"
+    },
+    "preview": {
+        "textColor": "#FFFFFF",
+        "backgroundColor": "#000000DD",
+        "selectedTextBackgroundColor": "#4175A7AA",
+        "selectedTextColor":           "#000000"
+    },
+    "spacing": 0
+}
+```
