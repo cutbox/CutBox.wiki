@@ -1,10 +1,59 @@
-CutBox has a few color themes to choose from, use <kbd>Cmd</kbd> + <kbd>t</kbd> to cycle through them or pick one in preferences.
+CutBox has several color themes to choose from, use <kbd>Cmd</kbd> + <kbd>t</kbd> to cycle through them or pick one in preferences.
+
+
+# Built in color themes
+
+# Darkness
+
+[[images/darkness.png]]
+
+# Skylight
+
+[[images/skylight.png]]
+
+# Sandy Beach
+
+[[images/sandy-beach.png]]
+
+# Darktooth
+
+[[images/darktooth.png]]
+
+# Creamsody
+
+[[images/creamsody.png]]
+
+# Purple Haze
+
+[[images/purple-haze.png]]
+
+# Verdant
+
+[[images/verdant.png]]
+
+# Amber Cathode
+
+[[images/amber-cathode.png]]
+
+# macOS
+
+[[images/macos.png]]
+
+# macOS Graphite
+
+[[images/macos-graphite.png]]
+
+# StandardDark
+
+[[images/standarddark.png]]
 
 # User created themes.
 
 From CutBox v 1.4.18 you can use custom themes.  
 
 Themes are in a JSON format and stored in `~/.config/cutbox/` as files with the extension `.cutboxTheme`.
+
+You can access the built in themes at https://github.com/cutbox/CutBox/tree/master/CutBox/CutBox/themes
 
 The JSON format is as follows.
 
@@ -52,50 +101,3 @@ Spacing values can be floating point or integer, setting them too large will loo
 ```
 CutBox will show error messages here. 
 
-# Customizing Built in Themes
-
-You can access the built in themes at https://github.com/cutbox/CutBox/tree/master/CutBox/CutBox/themes
-
-# Darkness
-
-[[images/darkness.png]]
-
-# Skylight
-
-[[images/skylight.png]]
-
-# Sandy Beach
-
-[[images/sandy-beach.png]]
-
-# Darktooth
-
-[[images/darktooth.png]]
-
-# Creamsody
-
-[[images/creamsody.png]]
-
-# Purple Haze
-
-[[images/purple-haze.png]]
-
-# Verdant
-
-[[images/verdant.png]]
-
-# Amber Cathode
-
-[[images/amber-cathode.png]]
-
-# macOS
-
-[[images/macos.png]]
-
-# macOS Graphite
-
-[[images/macos-graphite.png]]
-
-# StandardDark
-
-[[images/standarddark.png]]
