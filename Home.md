@@ -1,4 +1,3 @@
-- [[Searching]] (and pasting)
 - [[Search and Paste]]
 - [[Pasting multiple items]]
 - [[Favorites]]
