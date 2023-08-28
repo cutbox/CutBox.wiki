@@ -1,8 +1,8 @@
 # [CutBox Docs](https://github.com/cutbox/CutBox/wiki)
 
-- [[Search and Paste]]
-    - [Search modes](./Search-and-Paste#switching-between-search-modes)
-    - [[Pasting multiple items]]
+- [Search and Paste](Search-and-Paste)
+    - [Search modes](Search-and-Paste#switching-between-search-modes)
+    - [Pasting multiple items](Pasting-multiple-items)
 - [[Preferences]]
 - [[Favorites]]
     - [[Protecting Favorites]]
