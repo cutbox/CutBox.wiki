@@ -4,7 +4,7 @@
 - Launch on Login (start CutBox every time you login)
 - Protect favorites (when you clear CutBox favorites are safe)
 
-[[images/cutbox-general-prefs.png]]
+[[cutbox-general-prefs.png]]
 
 # Display
 
