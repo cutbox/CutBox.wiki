@@ -11,4 +11,6 @@
     - [[Javascript Examples]]
     - [[cutbox.js specification]]
 
-# [Download CutBox](https://github.com/cutbox/CutBox/releases/latest)
+### [Download CutBox Latest Release](https://github.com/cutbox/CutBox/releases/latest)
+
+#### [CutBox GitHub Repo](https://github.com/cutbox/CutBox/)
