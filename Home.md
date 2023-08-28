@@ -3,7 +3,7 @@
     - [Pasting multiple items](Pasting-multiple-items)
 - [Preferences](Preferences)
     - [Favorites](Favorites)
-        - [Protecting Favorites](Protecting Favorites)
+        - [Protecting Favorites](Protecting-Favorites)
     - [Start CutBox when you login](Start-CutBox-when-you-login)
     - [Color themes](Color-themes)
     - [Javascript support in CutBox](Javascript-support-in-CutBox)
