@@ -1,6 +1,7 @@
 # [CutBox Docs](https://github.com/cutbox/CutBox/wiki)
 
 - [[Search and Paste]]
+    - [[Search-and-Paste#regular-expression-searching]]
 - [[Pasting multiple items]]
 - [[Favorites]]
     - [[Protecting Favorites]]
