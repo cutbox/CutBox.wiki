@@ -1,6 +1,5 @@
-# [CutBox help](https://github.com/cutbox/CutBox/wiki)
+# [CutBox Docs](https://github.com/cutbox/CutBox/wiki)
 
-- [[Searching]]
 - [[Search and Paste]]
 - [[Pasting multiple items]]
 - [[Favorites]]
