@@ -35,4 +35,4 @@ Use the Javascript REPL to check your `~/.cutbox.js` is working as you expected 
 
 [[images/cutbox-js-prefs.png]]
 
-Read more about Javascript support [[Javascript-support]]
+Read more about Javascript support [[Javascript-support-in-CutBox]]
