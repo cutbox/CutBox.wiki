@@ -11,7 +11,7 @@
         - [cutbox.js specification](cutbox.js-specification)
 - [CutBox CLI](CutBox-CLI)
 - [Installation Notes](Installation-Notes)
-- [[Keyboard Shortcuts]]
+- [Keyboard Shortcuts](Keyboard-Shortcuts)
 
 ### [Download CutBox Latest Release](https://github.com/cutbox/CutBox/releases/latest)
 
