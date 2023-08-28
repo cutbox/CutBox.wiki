@@ -5,47 +5,47 @@ CutBox has several color themes to choose from, use <kbd>Cmd</kbd> + <kbd>t</kbd
 
 # Darkness
 
-[[images/darkness.png]]
+![](images/darkness.png)
 
 # Skylight
 
-[[images/skylight.png]]
+![](images/skylight.png)
 
 # Sandy Beach
 
-[[images/sandy-beach.png]]
+![](images/sandy-beach.png)
 
 # Darktooth
 
-[[images/darktooth.png]]
+![](images/darktooth.png)
 
 # Creamsody
 
-[[images/creamsody.png]]
+![](images/creamsody.png)
 
 # Purple Haze
 
-[[images/purple-haze.png]]
+![](images/purple-haze.png)
 
 # Verdant
 
-[[images/verdant.png]]
+![](images/verdant.png)
 
 # Amber Cathode
 
-[[images/amber-cathode.png]]
+![](images/amber-cathode.png)
 
 # macOS
 
-[[images/macos.png]]
+![](images/macos.png)
 
 # macOS Graphite
 
-[[images/macos-graphite.png]]
+![](images/macos-graphite.png)
 
 # StandardDark
 
-[[images/standarddark.png]]
+![](images/standarddark.png)
 
 # User created themes.
 
@@ -105,7 +105,7 @@ CutBox will show error messages here.
 
 ### Olivetti-lettera 
 
-[[images/olivetti-lettera.png]]
+![](images/olivetti-lettera.png)
 
 ```json
 {
@@ -135,7 +135,7 @@ CutBox will show error messages here.
 
 ### Aquaman
 
-[[images/aquaman.png]]
+![](images/aquaman.png)
 
 ```json
 {
@@ -165,7 +165,7 @@ CutBox will show error messages here.
 
 ### Standard 
 
-[[images/standard.png]]
+![](images/standard.png)
 
 ```json
 {
@@ -195,7 +195,7 @@ CutBox will show error messages here.
 
 ### Broken
 
-[[images/broken.png]]
+![](images/broken.png)
 
 ```json
 {

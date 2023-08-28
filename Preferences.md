@@ -4,7 +4,7 @@
 - Launch on Login (start CutBox every time you login)
 - Protect favorites (when you clear CutBox favorites are safe)
 
-[[images/cutbox-general-prefs.png]]
+![](images/cutbox-general-prefs.png)
 
 # Display
 
@@ -12,7 +12,7 @@
 
 - Color theme - select from a few different color themes.
 
-[[images/cutbox-select-theme.png]]
+![](images/cutbox-select-theme.png)
 
 # Advanced 
 
@@ -24,7 +24,7 @@
 
 If you would like more flexibility for wrapping and joining text you can script CutBox with Javascript...
 
-[[images/cutbox-advanced-prefs.png]]
+![](images/cutbox-advanced-prefs.png)
 
 # Javascript
 
@@ -33,6 +33,6 @@ Use the Javascript REPL to check your `~/.cutbox.js` is working as you expected 
 - Reload your `~/.cutbox.js` script.
 - Clear the REPL
 
-[[images/cutbox-js-prefs.png]]
+![](images/cutbox-js-prefs.png)
 
 Read more about Javascript support [[Javascript-support-in-CutBox]]
