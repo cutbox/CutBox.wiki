@@ -19,3 +19,7 @@ CutBox default search mode uses fuzzy matching, type some characters and CutBox 
 # Regular expression searching
 
 For very specific match/filtering use PCRE (Perl compatible regular expressions), you can select case insensitive and case sensitive matching.
+
+# Exact match 
+
+When you want to find using an exact string match
