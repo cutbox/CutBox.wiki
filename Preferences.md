@@ -18,7 +18,13 @@
 
 - History Limit - limit how much CutBox stores, by default that's unlimited, so you may find things slowing down if you have too much in the history.  (You can see how much space is used by history items here too.)
 
-- Clear History - Clear history using time
+- Clear History - options to clear history
+    - Last 5 Min
+    - Last 1 Hour
+    - Last 24 Hours
+    - Older than 7 days
+    - Older than 30 days
+    - Clear Entire History
 
 - Join - when you paste from CutBox you can select multiple items and decide how they're joined together. (Newlines by default)  When you choose strings, you can use  <kbd>**Opt**</kbd> + <kbd>**Enter**</kbd> to add newlines.
 
