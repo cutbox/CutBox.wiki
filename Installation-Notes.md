@@ -1,5 +1,5 @@
 
-# Install via Homebrew Cask (recommended)
+# Install via Homebrew Cask - Recommended
 
 Install the compiled package.
 ```sh
@@ -15,7 +15,7 @@ Open the CutBox latest release page [cutbox/CutBox/releases/latest](https://gith
 
 Download the DMG and open it on macOS. You'll find `CutBox.app` & `cutbox` (cli tool) inside.
 
-![](images/cutbox-dmg-1.6.0.png)
+<img width="75%" src="images/cutbox-dmg-1.6.0.png">
 
 Drag the `.app` to `/Applications` and copy `cutbox` to your somewhere in exec `$PATH`, for example, `/usr/local/bin`.
 
@@ -61,7 +61,7 @@ Open **System Preferences -> Security & Privacy -> Privacy -> Accessibility**
 
 Unlock the panel and add CutBox to the list of apps (also switch on the check box next to its icon). 
 
-![Apple System Preferences  -> Security & Privacy -> Privacy -> Accessibility](images/apple-security-accessibility.png)
+<img width="75%" src="images/apple-security-accessibility.png" alt="Apple System Preferences  -> Security & Privacy -> Privacy -> Accessibility">
 
 Do the same for input monitoring...:
 
@@ -69,7 +69,7 @@ Go to **System Preferences -> Security & Privacy -> Privacy -> Input Monitoring*
 
 Make sure CutBox is in the list and its checkbox is on.
 
-![Apple System Preferences  -> Security & Privacy -> Privacy -> Input Monitoring](images/apple-security-input-monitoring.png)
+<img width="75%" src="images/apple-security-input-monitoring.png" alt="Apple System Preferences -> Security & Privacy -> Privacy -> Input Monitoring">
 
 ### Please Note
 
