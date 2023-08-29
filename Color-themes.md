@@ -1,11 +1,12 @@
 CutBox has several color themes to choose from, use <kbd>Cmd</kbd> + <kbd>t</kbd> to cycle through them or pick one in preferences.
 
-
 # Built in color themes
 
-# Darkness
+# Standard (Default)
 
-![](images/darkness.png)
+Standard replaces the old Darkness theme (Darkness can added to `~/.config/cutbox/` [see below](User-created-themes)) 
+
+![](images/standard.png)
 
 # Skylight
 
@@ -164,6 +165,8 @@ CutBox will show error messages here.
 ```
 
 ### Standard 
+
+Now the default theme for CutBox
 
 ![](images/standard.png)
 

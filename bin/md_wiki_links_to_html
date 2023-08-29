@@ -1,0 +1,25 @@
+#!/usr/bin/env python3
+
+import re
+import sys
+
+def update_links(match):
+    return f"]({match.group(1)}.html)"
+
+if len(sys.argv) != 3:
+    print("Usage: ./md_wiki_links_to_html input.md output.md")
+    sys.exit(1)
+
+input_file = sys.argv[1]
+output_file = sys.argv[2]
+
+with open(input_file, 'r') as f:
+    markdown_content = f.read()
+
+pattern = r"\]\(([\w-]+)\)"
+updated_content = re.sub(pattern, update_links, markdown_content)
+
+with open(output_file, 'w') as f:
+    f.write(updated_content)
+
+print(f"Conversion complete. Modified content saved to '{output_file}'.")
