@@ -8,12 +8,14 @@ A JavaScript file which contains an array (`cutboxFunctions`) of objects contain
 
 Note: With subsequent versions of CutBox function description metadata may extend to allow for new features.
 
-# 1.5.0
+# 1.6.0
 
 # In a nutshell
 
 ```js
-var cutboxFunctions = [
+// Note: use of top level 'this' (aka 'globalThis') is 
+// required to persist state across evaluations.
+this.cutboxFunctions = [
     { fn: CutBoxFunction, name: String }
     ...
 ];
@@ -37,7 +39,7 @@ Any valid JS function, or function reference can be used, providing it adheres t
 ```js
 let joinWithDashes = items => items.join(" - ")
 
-var cutboxFunctions = [
+this.cutboxFunctions = [
     { 
         name: "Join with spaces",
         fn: (i) => i.join("\n")
