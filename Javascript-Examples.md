@@ -23,7 +23,8 @@ var operatorSpacing = i => join(i.map(string =>
 
 var markdownCodeIndent = str => str.replace(/^/mg, "    ");
 
-var cutboxFunctions = [
+// Important Note: this.cutboxFunctions
+this.cutboxFunctions = [
   {
     // Acts like shell command: tr -s ' '
     name: "Squeeze",
