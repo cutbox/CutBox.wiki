@@ -42,7 +42,7 @@ let joinWithDashes = items => items.join(" - ")
 this.cutboxFunctions = [
     { 
         name: "Join with spaces",
-        fn: (i) => i.join("\n")
+        fn: (i) => i.join(" ")
     },
     { 
         name: "Join with dashes",
@@ -60,7 +60,7 @@ this.cutboxFunctions = [
     },
     {
         name: "Join with commas",
-        fn: function(items){ return items.join(", ") }
+        fn: function(items){ return items.join(",") }
     }
 ]
 ```
