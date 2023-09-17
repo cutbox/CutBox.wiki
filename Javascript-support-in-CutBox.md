@@ -1,6 +1,6 @@
-# Pasting through JavaScript
+# Paste Pipeline
 
-([and other languages!](#using-shell-commands))
+(Through JavaScript[and other languages!](#using-shell-commands))
 
 CutBox can send your selected item(s) through JavaScript functions before it's pasted.  You will need to create `~/.cutbox.js` first.
 
