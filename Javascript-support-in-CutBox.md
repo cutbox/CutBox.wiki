@@ -21,6 +21,26 @@ CutBox and press **Cmd** + **Enter**
 
 You'll see a new list showing your function names and preview of their output.
 
+CutBox will look for functions in an array (`this.cutboxFunctions`).
+
+See below:
+
+```javascript
+// function definitions in ~/.cutbox.js
+
+this.cutboxFunctions = [
+  {
+    name: "Join", // Names should be unique (if not the first named fn will win.)
+    fn: items => items.join(items.length > 0 ? "\n" : "")
+  },
+  {
+    name: "Join spaced",
+    fn: i => i.join(" ") // You can define functions inline
+  },
+]
+
+```
+
 Fuzzy search will filter down the functions by name, move up and down to select a function, pressing enter will paste.
 
 ## Using shell commands
@@ -60,28 +80,6 @@ require("~/.cutbox/mustache.js")
 ## Reloading
 
 (**Reload JavaScript** in CutBox's preferences.)
-
-CutBox will look for functions in an array called (`cutboxFunctions`).
-
-See below:
-
-```javascript
-var joining = items => items.map(e => e )
-                            .join(items.length > 0 ? "\n" : "")
-
-// After function definitions...
-
-var cutboxFunctions = [
-  {
-    name: "Join", // Names should be unique (if not the first named fn will win.)
-    fn: joining // You can use any function defined in .cutbox.js
-  },
-  {
-    name: "Join spaced",
-    fn: i => i.join(" ") // You can define functions inline
-  },
-]
-```
 
 ## Defining functions
 
