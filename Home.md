@@ -6,7 +6,7 @@
         - [Protecting Favorites](Protecting-Favorites)
     - [Start CutBox when you login](Start-CutBox-when-you-login)
     - [Color themes](Color-themes)
-    - [Javascript support in CutBox](Javascript-support-in-CutBox)
+    - [Paste Pipeline](Paste-Pipeline)
         - [Javascript Examples](Javascript-Examples)
         - [cutbox.js specification](cutbox.js-specification)
 - [CutBox CLI](CutBox-CLI)
