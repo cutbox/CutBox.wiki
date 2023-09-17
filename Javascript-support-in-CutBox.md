@@ -35,7 +35,7 @@ this.cutboxFunctions = [
   },
   {
     name: "Join spaced",
-    fn: i => i.join(" ") // You can define functions inline
+    fn: i => i.join(" ")
   },
 ]
 
